@@ -7,7 +7,7 @@
 ## About Me
 
 I'm a software engineer with a background in
-full-stack development, data analytics, and
+backend development, data analytics, and
 reporting. I'm interested in building reliable,
 maintainable applications that transform complex
 business requirements into practical software
